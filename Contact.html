@@ -1,0 +1,105 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+   
+  <nav aria-label="Main navigation" class="w3-bar w4-dark-grey">  
+  <a href="index.html">Home</a> |
+
+         <a href="about.html">About Me</a> |
+         <a href="Education.html">Education</a> |
+         <a href="student information.html">Student Information</a> |
+         <a href="skill.html">Skills</a> |
+         <a href="projects.html">Projects</a> |
+         <a href="Hobbies.html">Hobbies</a> |
+         <a href="Achievements.html">Achievements</a> |
+         <a href="Contact.html">Contact</a> |
+    </nav>  
+      
+       
+<!--.............................
+                himal
+................................-->
+<section id="contact">
+            <h2>Contact Me  <span class="w3-badge w3-large w3-blue">8</span></h2>
+            <p>Email: <a href="mailto:john@example.com">john@example.com</a></p>
+            <p>Phone: +81 90 1234 5678</p>
+            <p>GitHub: <a href="https://github.com/" target="_blank" rel="noopener noreferrer">My GitHub Profile</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">My LinkedIn Profile</a></p>
+
+            <h3>Student Information Form</h3>
+            <form action="#" method="post">
+                <p>
+                    <label for="student-name">Name:</label><br>
+                    <input type="text" id="student-name" name="student_name"
+                           placeholder="Enter your name" required>
+                </p>
+                <p>
+                    <label for="student-email">Email:</label><br>
+                    <input type="email" id="student-email" name="student_email"
+                           placeholder="Enter your email" required>
+                </p>
+                <p>
+                    <label for="student-age">Age:</label><br>
+                    <input type="number" id="student-age" name="age"
+                           min="1" max="120" placeholder="Enter your age">
+                </p>
+                <p>
+                    <label for="birth-date">Date of birth:</label><br>
+                    <input type="date" id="birth-date" name="birth_date" required>
+                </p>
+                <p>
+                    <label for="course">Course:</label><br>
+                    <select id="course" name="course" required>
+                        <option value="">Select a course</option>
+                        <option value="web-programming">Web Programming</option>
+                        <option value="data-science">Data Science</option>
+                        <option value="artificial-intelligence">Artificial Intelligence</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="campus">Campus:</label><br>
+                    <select id="campus" name="campus" required>
+                        <option value="">Select a campus</option>
+                        <option value="kyoto">Kyoto Campus</option>
+                        <option value="kamogawa">Kamogawa Campus</option>
+                        <option value="kcgi">KCGI Campus</option>
+                    </select>
+                </p>
+                <fieldset>
+                    <legend>Experience Level</legend>
+                    <input type="radio" id="beginner" name="experience" value="beginner">
+                    <label for="beginner">Beginner</label>
+
+                    <input type="radio" id="intermediate" name="experience" value="intermediate">
+                    <label for="intermediate">Intermediate</label>
+
+                    <input type="radio" id="advanced" name="experience" value="advanced">
+                    <label for="advanced">Advanced</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Skills</legend>
+                    <input type="checkbox" id="skill-html" name="skills[]" value="html">
+                    <label for="skill-html">HTML</label>
+
+                    <input type="checkbox" id="skill-css" name="skills[]" value="css">
+                    <label for="skill-css">CSS</label>
+
+                    <input type="checkbox" id="skill-javascript" name="skills[]" value="javascript">
+                    <label for="skill-javascript">JavaScript</label>
+                </fieldset>
+                <p>
+                    <button type="submit"
+                    class="w3-button w3-blue w3-hover-dark-grey">Submit Information</button>
+                    <button type="reset">Reset Form</button>
+                </p>
+            </form>
+        </section>
+ </body>
+ </html>
